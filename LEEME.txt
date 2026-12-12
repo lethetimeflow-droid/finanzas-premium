@@ -1,0 +1,27 @@
+FINANZAS PREMIUM 1.0 — WEB OFICIAL
+
+Vista previa local: descomprime el ZIP y abre index.html en Finder.
+No requiere npm, servidor, ni tocar la aplicación macOS.
+
+PUBLICAR EN GITHUB PAGES
+1. Accede a https://github.com/new con tu cuenta.
+2. Crea un repositorio público independiente: finanzas-premium (si está disponible).
+3. En el repositorio, Add file > Upload files. Sube el CONTENIDO de esta carpeta: index.html, soporte.html, style.css y la carpeta assets completa. No subas el ZIP ni el proyecto de la aplicación. LEEME.txt es opcional; se recomienda conservarlo solo localmente.
+4. Commit changes en main.
+5. Settings > Pages > Source: Deploy from a branch > main > / (root) > Save.
+6. Comprueba la URL que muestra GitHub en Settings > Pages.
+
+Si utilizas la cuenta lethetimeflow-droid y el repositorio finanzas-premium, las URL previstas son:
+Marketing: https://lethetimeflow-droid.github.io/finanzas-premium/
+Soporte: https://lethetimeflow-droid.github.io/finanzas-premium/soporte.html
+Privacidad existente: https://lethetimeflow-droid.github.io/finanzas-premium-privacidad/
+Son URL previstas, no páginas que hayamos publicado o verificado.
+
+ANTES DE ENVIAR A APPLE
+- Añadir en soporte.html un correo de soporte real y operativo y los datos de contacto que exijan Apple y la legislación aplicable. Buscar id="estado-contacto". La página es publicable como pre-lanzamiento, pero todavía no cumple por sí sola el requisito de contacto de Apple.
+- Comprobar manualmente que la política de privacidad abre correctamente. Se conserva la URL existente, sin modificarla.
+- Revisar la declaración de privacidad, la compatibilidad definitiva y el precio confirmado en App Store Connect.
+- Cuando la aplicación se publique, sustituir el estado de pre-lanzamiento por la disponibilidad real y añadir el enlace oficial de la Mac App Store. No usar insignias de descarga antes de tener el enlace.
+- No subir bases de datos, copias de seguridad ni datos financieros reales al repositorio público.
+
+Esta web usa HTML y CSS, imágenes locales y no incorpora JavaScript, analítica, cookies propias ni formularios externos. GitHub Pages puede registrar datos técnicos de acceso como proveedor de alojamiento.
