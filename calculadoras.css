@@ -1,1 +1,20 @@
 .fp-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px;align-items:start}.fp-panel{background:#101f33;border:1px solid #34465c;border-radius:20px;padding:24px;color:#eef4fc;min-width:0}.fp-panel h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:0 0 16px}.fp-fields,.fp-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.fp-fields label{font-size:.9rem;display:flex;flex-direction:column;gap:6px;color:#d4dfeb}.fp-fields input{width:100%;min-width:0;box-sizing:border-box;border:1px solid #597087;border-radius:8px;padding:12px;background:#081221;color:#fff;font:inherit;color-scheme:dark;margin-top:auto}.fp-metric{background:#081221;border-radius:12px;padding:16px;min-width:0;border:1px solid #2c4056}.fp-metric span{font-size:.85rem;color:#bacbdb;display:block}.fp-metric strong{display:block;font-size:clamp(1.1rem,2.3vw,1.65rem);overflow-wrap:anywhere;margin-top:8px;color:#e8f4ff;font-variant-numeric:tabular-nums}.fp-metric:first-child{border-color:#4a967d}.fp-metric:first-child strong{color:#8ce6b8}.fp-panel .actions{margin-top:20px;flex-wrap:wrap}.fp-panel button{cursor:pointer;font:inherit}.fp-table{overflow:auto;max-height:480px}.fp-table table{border-collapse:collapse;width:100%;white-space:nowrap;font-variant-numeric:tabular-nums}.fp-table th,.fp-table td{padding:10px 12px;border-bottom:1px solid #34465c;text-align:right}.fp-table th:first-child,.fp-table td:first-child{text-align:left}.fp-table th{position:sticky;top:0;background:#101f33}.fp-error{color:#ffb5a9}.fp-note{color:#bdcbdb;font-size:.9rem}.fp-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:16px}.fp-link{display:block;background:#101f33;border:1px solid #34465c;padding:20px;border-radius:16px;color:#edf4fc;text-decoration:none}.fp-link strong{display:block;color:#a8d1ff;font-size:1.12rem;margin-bottom:8px}.fp-link span{font-size:.9rem;color:#c6d5e5}.fp-link:hover,.fp-link:focus-visible{border-color:#8cb9f0}@media(max-width:850px){.fp-layout{grid-template-columns:1fr}}@media(max-width:480px){.fp-fields,.fp-metrics{grid-template-columns:1fr}.fp-panel{padding:16px}}
+
+.plan h1{font-size:clamp(2rem,4.4vw,3.8rem);overflow-wrap:anywhere}
+.plan .support-head{padding:36px 0 24px}
+.plan .support-section{padding:24px 0}
+.plan progress{display:block;width:100%;height:12px;accent-color:#70dfb0;margin:20px 0 8px}
+.plan .fp-table{margin-top:12px;max-height:300px}
+.plan tbody th{position:static;font-weight:500}
+.plan details{margin-top:16px}
+.plan summary{color:#acd3ff;cursor:pointer;font-weight:600}
+.plan .support-card p{max-width:80ch}
+.plan input:user-invalid{border-color:#ff9e90}
+.plan [tabindex]:focus-visible{outline:2px solid #8ebcff}
+.directory .fp-link{display:flex;flex-direction:column;transition:transform .18s}
+.directory .fp-link:hover{transform:translateY(-3px)}
+.directory svg{color:#86e1c0;margin-bottom:20px}
+.directory .fp-link strong{color:#f4f7ff;line-height:1.35}
+.directory .fp-link:after{content:"Calcular  →";padding-top:18px;margin-top:auto;font-size:.88rem;color:#a8d1ff;font-weight:600}
+@media(min-width:1000px){.directory .fp-links{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:570px){.plan .support-head,.plan .support-section{padding:18px 0}.plan .fp-layout{gap:14px}.plan .fp-fields{gap:10px}.plan .fp-fields input{font-size:16px;padding:9px}.plan .fp-panel .actions{gap:8px}}
