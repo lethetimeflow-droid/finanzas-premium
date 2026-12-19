@@ -34,15 +34,37 @@
   tabs.setAttribute('role', 'tablist')
   show(0)
   tabs.hidden = false
+  const byId = id => document.getElementById(id)
+  const region = byId('region')
+  const currency = byId('currency')
   const options = document.querySelectorAll('input[name="destino"]')
   function preview() {
     const linked = document.querySelector('input[name="destino"]:checked').value === 'cuenta'
-    document.getElementById('saldo').textContent = linked ? '3.622,00 €' : '3.640,00 €'
-    document.getElementById('efecto').textContent = linked
-      ? 'El gasto queda en el historial y se restan 18,00 € de la cuenta.'
+    const money = new Intl.NumberFormat('es-' + region.value, {
+      style: 'currency', currency: currency.value, currencyDisplay: 'code', maximumFractionDigits: 2
+    })
+    const format = value => money.format(value)
+    byId('demo-assets').textContent = format(12500)
+    byId('demo-debts').textContent = format(2500)
+    byId('demo-net').textContent = format(10000)
+    byId('debit').textContent = format(-18)
+    byId('saldo').textContent = format(linked ? 3622 : 3640)
+    byId('efecto').textContent = linked
+      ? 'El gasto queda en el historial y se restan ' + format(18) + ' de la cuenta.'
       : 'El gasto queda en el historial y el saldo no cambia.'
   }
+  function chooseRegion(keep) {
+    const { local, name } = region.selectedOptions[0].dataset
+    const available = new Map([[local, name], ['USD', 'Dólar estadounidense'], ['EUR', 'Euro']])
+    const selected = keep && available.has(currency.value) ? currency.value : local
+    currency.replaceChildren(...Array.from(available, ([code, label]) => new Option(code + ' · ' + label, code)))
+    currency.value = selected
+    preview()
+  }
+  region.addEventListener('change', () => chooseRegion(false))
+  currency.addEventListener('change', preview)
   options.forEach(input => input.addEventListener('change', preview))
-  window.addEventListener('pageshow', preview)
-  preview()
+  window.addEventListener('pageshow', () => chooseRegion(true))
+  chooseRegion(false)
+  byId('selectors').hidden = false
 })()

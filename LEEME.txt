@@ -1,11 +1,11 @@
-FINANZAS PREMIUM 1.1
-Web de la aplicación para Mac, iPhone y iPad
+FINANZAS PREMIUM 1.2
+Versión internacional para Mac 1.2.0, iPhone y iPad 1.2.
 
-La portada y el centro de ayuda están en index.html y soporte.html. Las capturas muestran la interfaz de la versión 1.1 con datos de demostración. La página de ayuda enlaza el manual de nueve páginas en PDF.
+La portada y el centro de ayuda están en index.html y soporte.html. Las capturas muestran la interfaz de la versión 1.2 con datos ficticios. El manual de diez páginas está en Finanzas_Premium_1_2_Manual_de_usuario.pdf. Se conserva el PDF anterior para que sigan funcionando los enlaces antiguos.
 
-La portada presenta el precio en España y el anuncio «Próximamente en la App Store». El enlace de descarga de la aplicación queda pendiente de comprobar la disponibilidad en la tienda española. Las ocho calculadoras de calculadoras.html se utilizan de forma independiente en el navegador.
+La portada diferencia los 22 perfiles regionales, las 19 monedas del patrimonio y las 19 tiendas previstas. Los precios corresponden a la consulta de App Store Connect del 19 de diciembre de 2026. Antes de anunciar disponibilidad, comprueba los precios y las tiendas que realmente permiten la descarga en ambas plataformas. Las ocho calculadoras de calculadoras.html son independientes de la aplicación.
 
-GitHub Pages sirve los archivos estáticos desde la raíz de la rama main. Para revisar una copia en local, abre index.html o sirve el directorio con un servidor HTTP local. No requiere compilación. portada.js controla la galería y el ejemplo de saldo. visitas.js carga Google Analytics cuando el visitante acepta las cookies de análisis.
+GitHub Pages sirve los archivos estáticos desde la raíz de la rama main. Abre index.html o sirve el directorio por HTTP. portada.js controla la galería y los ejemplos interactivos. visitas.js carga Google Analytics solo si el visitante acepta las cookies de análisis.
 
 Portada
 https://lethetimeflow-droid.github.io/finanzas-premium/
@@ -16,4 +16,4 @@ https://lethetimeflow-droid.github.io/finanzas-premium/soporte.html#manual
 Política de privacidad de la aplicación
 https://lethetimeflow-droid.github.io/finanzas-premium-privacidad/
 
-Las imágenes de demostración deben contener únicamente datos ficticios. El repositorio es público.
+Utiliza solo datos ficticios en las demostraciones. El repositorio es público.
