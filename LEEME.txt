@@ -1,7 +1,9 @@
-FINANZAS PREMIUM 1.2
-Versión internacional para Mac 1.2.0, iPhone y iPad 1.2.
+FINANZAS PREMIUM 1.2.2
+Versión internacional para Mac, iPhone y iPad.
 
-La portada y el centro de ayuda están en index.html y soporte.html. Las capturas muestran la interfaz de la versión 1.2 con datos ficticios. El manual de diez páginas está en Finanzas_Premium_1_2_Manual_de_usuario.pdf. Se conserva el PDF anterior para que sigan funcionando los enlaces antiguos.
+La portada y el centro de ayuda están en index.html y soporte.html. Las capturas muestran la interfaz con datos ficticios. El manual de doce páginas está en Finanzas_Premium_1_2_2_Manual_de_usuario.pdf. Se conservan los PDF anteriores para que sigan funcionando los enlaces antiguos.
+
+La demostración permite elegir la moneda del patrimonio y cambiar el formato regional de forma independiente. La moneda se fija en la aplicación al guardar el primer registro.
 
 La portada diferencia los 22 perfiles regionales, las 19 monedas del patrimonio y las 19 tiendas previstas. Los precios corresponden a la consulta de App Store Connect del 19 de diciembre de 2026. Antes de anunciar disponibilidad, comprueba los precios y las tiendas que realmente permiten la descarga en ambas plataformas. Las ocho calculadoras de calculadoras.html son independientes de la aplicación.
 

@@ -188,3 +188,7 @@ select:focus-visible{outline:3px solid var(--ice);outline-offset:3px}
   .region-form select{font-size:16px}
   .intro .btn{width:auto}
 }
+/* Vista previa del formato de la versión 1.2.2 */
+.region-form .format-choice{grid-column:1/-1}
+.region-form select{min-width:0}
+#region-title{max-width:18ch;text-wrap:balance}

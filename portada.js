@@ -37,16 +37,19 @@
   const byId = id => document.getElementById(id)
   const region = byId('region')
   const currency = byId('currency')
+  const regionalFormat = byId('format-region')
+  // La región de presentación es independiente de la moneda del patrimonio.
+  regionalFormat.replaceChildren(...Array.from(region.options, item => new Option(item.textContent, item.value)))
   const options = document.querySelectorAll('input[name="destino"]')
   function preview() {
     const linked = document.querySelector('input[name="destino"]:checked').value === 'cuenta'
-    const money = new Intl.NumberFormat('es-' + region.value, {
+    const money = new Intl.NumberFormat('es-' + regionalFormat.value, {
       style: 'currency', currency: currency.value, currencyDisplay: 'code', maximumFractionDigits: 2
     })
     const format = value => money.format(value)
-    byId('demo-assets').textContent = format(12500)
+    byId('demo-assets').textContent = format(12500.5)
     byId('demo-debts').textContent = format(2500)
-    byId('demo-net').textContent = format(10000)
+    byId('demo-net').textContent = format(10000.5)
     byId('debit').textContent = format(-18)
     byId('saldo').textContent = format(linked ? 3622 : 3640)
     byId('efecto').textContent = linked
@@ -59,10 +62,12 @@
     const selected = keep && available.has(currency.value) ? currency.value : local
     currency.replaceChildren(...Array.from(available, ([code, label]) => new Option(code + ' · ' + label, code)))
     currency.value = selected
+    if (!keep || !regionalFormat.value) regionalFormat.value = region.value
     preview()
   }
   region.addEventListener('change', () => chooseRegion(false))
   currency.addEventListener('change', preview)
+  regionalFormat.addEventListener('change', preview)
   options.forEach(input => input.addEventListener('change', preview))
   window.addEventListener('pageshow', () => chooseRegion(true))
   chooseRegion(false)
