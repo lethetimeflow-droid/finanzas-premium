@@ -1,11 +1,11 @@
-FINANZAS PREMIUM 1.2.2
-Versión internacional para Mac, iPhone y iPad.
+FINANZAS PREMIUM
+Versiones a la venta el 21 de diciembre de 2026 en la App Store de 18 países. iPhone y iPad usan la versión 1.2.2 y Mac la 1.1.0, con el euro como moneda base.
 
 La portada y el centro de ayuda están en index.html y soporte.html. Las capturas muestran la interfaz con datos ficticios. El manual de doce páginas está en Finanzas_Premium_1_2_2_Manual_de_usuario.pdf. Se conservan los PDF anteriores para que sigan funcionando los enlaces antiguos.
 
 La demostración permite elegir la moneda del patrimonio y cambiar el formato regional de forma independiente. La moneda se fija en la aplicación al guardar el primer registro.
 
-La portada diferencia los 22 perfiles regionales, las 19 monedas del patrimonio y las 19 tiendas previstas. Los precios corresponden a la consulta de App Store Connect del 19 de diciembre de 2026. Antes de anunciar disponibilidad, comprueba los precios y las tiendas que realmente permiten la descarga en ambas plataformas. Las ocho calculadoras de calculadoras.html son independientes de la aplicación.
+La portada distingue los 22 perfiles regionales y las 19 monedas de iPhone y iPad de las 18 tiendas con venta activa. Los precios y la disponibilidad se comprobaron en App Store Connect el 21 de diciembre de 2026. España sigue pendiente. Cuando cambie la distribución, revisa los enlaces por país, la portada, el centro de ayuda y los avisos de las calculadoras. Las ocho calculadoras de calculadoras.html son independientes de la aplicación.
 
 GitHub Pages sirve los archivos estáticos desde la raíz de la rama main. Abre index.html o sirve el directorio por HTTP. portada.js controla la galería y los ejemplos interactivos. visitas.js carga Google Analytics solo si el visitante acepta las cookies de análisis.
 
